@@ -1,0 +1,61 @@
+BAHSETTİĞİM ÖLÇÜM BİLGİLERİ GERÇEK VERİLER DEĞİLDİR
+
+SIRAYLA NELER ÖĞRENDİM:
+Pandas ve Numpy kütüphaneleri kuruldu.
+pd.read_csv("skulls3.csv")
+Ölçüm bilgileri dizilerde tutuldu.
+Çeşitli türlere ait kafatası ölçüm bilgileri gruplandırılıp verilerin
+türlere göre minimum, maksimum ve ortalamaları hesaplandı.
+Numpy kullanılıp ölçüm bilgilerinin gruplara göre standart sapması,
+boyutu, medyanı, ortalaması alındı.
+Pandas kullanıldı.
+matplotlib ile grafik oluşturuldu.
+enumerate, head, groupby kullanıldı.
+Sütun grafiği oluşturuldu.
+Ölçümler arasındaki korelasyon gösterildi.
+Makine öğrenmesine giriş yapıldı.
+Eğitim ve test verileri ayrıldı.
+Scikit-learn kütüphanesi kullanıldı.
+Lineer regresyon oluşturulup modelin eğitilmesi
+Model tahminleriyle ölçüm bilgilerinin değerleri karşılaştırıldı.
+Hata türleri öğrenildi: MAE, MSE, RMSE, R²
+Çeşitli ölçüm bilgileri girilerek tahminler, hesaplamalar yapıldı.
+Karar ağacı regresyonu oluşturuldu, ağacın değeri belirlendi.
+Eğitim verileri kullanılarak model eğitildi.
+Pillow kütüphanesi kuruldu.
+Görüntü diziye dönüştürüldü.
+Görüntü gri yapıldı.
+Piksel verileri üzerinde boyutlandırma, griye dönüştürme gibi işlemler yapıldı.
+Canny ile görüntünün kenarları belirlendi.
+Sobel ile parlaklık değerleri belirlendi.
+Birkaç görüntü bir pencerede yan yana gösterildi.
+(CANNY VE SOBEL YÖNTEMLERİNE TEKRAR BAKILACAK, 33. GÜN SONRASINDAKİ DOSYALARA TEKRAR BAKILACAK.)
+
+
+5.12.2026
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -20,7 +20,7 @@ Lineer regresyon oluşturulup modelin eğitilmesi
 Model tahminleriyle ölçüm bilgilerinin değerleri karşılaştırıldı.
 Hata türleri öğrenildi: MAE, MSE, RMSE, R²
 Çeşitli ölçüm bilgileri girilerek tahminler, hesaplamalar yapıldı.
-Karar ağacı regresyonu oluşturuldu, ağacın değeri belirlendi.
+Karar ağacı regresyonu oluşturuldu, ağacın derinlik değeri belirlendi.
 Eğitim verileri kullanılarak model eğitildi.
 Pillow kütüphanesi kuruldu.
 Görüntü diziye dönüştürüldü.
@@ -31,11 +31,7 @@ Sobel ile parlaklık değerleri belirlendi.
 Birkaç görüntü bir pencerede yan yana gösterildi.
 (CANNY VE SOBEL YÖNTEMLERİNE TEKRAR BAKILACAK, 33. GÜN SONRASINDAKİ DOSYALARA TEKRAR BAKILACAK.)
 
-
 5.12.2026
-
-
-
 
 
 
